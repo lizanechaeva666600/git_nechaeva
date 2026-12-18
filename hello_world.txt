@@ -1,1 +1,2 @@
 Hello lisochk!
+Second line from feature branch
